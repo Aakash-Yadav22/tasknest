@@ -1,4 +1,3 @@
-````md
 # TaskNest 🗂️
 
 TaskNest is a modern task management (to-do) web application built with **Next.js** and **Supabase**. It allows users to authenticate securely and manage their personal tasks through a clean, responsive dashboard interface.
@@ -72,3 +71,4 @@ npx pnpm dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+
